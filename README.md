@@ -1,5 +1,7 @@
 # tgtg-jp
 
+**日本語** | [English](README.en.md) | [中文](README.zh-CN.md)
+
 [![test](https://github.com/masteren/tgtg-jp/actions/workflows/test.yml/badge.svg)](https://github.com/masteren/tgtg-jp/actions/workflows/test.yml)
 
 フードロス削減アプリ [Too Good To Go](https://www.toogoodtogo.com/ja)（以下 TGTG）のお気に入り店舗を定期的に確認し、
